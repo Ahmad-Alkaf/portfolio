@@ -36,7 +36,7 @@ import remarkSmartypants from 'remark-smartypants';
 import { unified } from 'unified';
 import { SKIP, visit } from 'unist-util-visit';
 import { getDict, isolateLatin, localePath, plainText, type Lang } from '@/i18n';
-import { site } from '@/site.config';
+import { externalRel, site } from '@/site.config';
 
 export type RenderOptions = {
 	/** Folder for relative image paths (Chirpy `media_subpath`). */
@@ -229,7 +229,7 @@ function rehypeSite(options: RenderOptions) {
 				const href = node.properties.href;
 				if (isExternal(href)) {
 					node.properties.target = '_blank';
-					node.properties.rel = ['noopener', 'noreferrer'];
+					node.properties.rel = externalRel(href).split(' ');
 				} else if (href.startsWith('/') && !href.startsWith('//')) {
 					const [, pagePath = '', rest = ''] = href.match(/^([^?#]*)(.*)$/) ?? [];
 					if (!/\.[a-z0-9]+$/i.test(pagePath)) {

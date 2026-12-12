@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { ArrowUpRightIcon, GitHubIcon } from './icons';
 import type { Post, TagItem } from '@/lib/content';
 import { getDict, plainText, type Lang } from '@/i18n';
+import { externalRel } from '@/site.config';
 
 /** The fields that the project cards need (no HTML body). `lang` gives the language of the labels. */
 export type ProjectSummary = Pick<
@@ -89,7 +90,7 @@ export function Shot({ post, sizes, priority = false, href }: { post: ProjectSum
 				<div className="shot-bar" dir="ltr" aria-hidden={live ? undefined : true}>
 					<span className="shot-dots" aria-hidden="true" />
 					{live ? (
-						<a className="shot-url" href={live} target="_blank" rel="noopener noreferrer">
+						<a className="shot-url" href={live} target="_blank" rel={externalRel(live)}>
 							<span className="shot-url-text">{label}</span>
 							<ArrowUpRightIcon width={11} height={11} />
 							<span className="visually-hidden">{newTab}</span>
@@ -138,7 +139,7 @@ function withLiveLink(text: string, live: string | undefined, newTab: string): R
 	return parts.map((part, i) => (
 		<Fragment key={i}>
 			{i > 0 ? (
-				<a className="ext-link" href={live} target="_blank" rel="noopener noreferrer">
+				<a className="ext-link" href={live} target="_blank" rel={externalRel(live)}>
 					{host}
 					<ArrowUpRightIcon width={13} height={13} />
 					<span className="visually-hidden">{newTab}</span>
@@ -158,7 +159,7 @@ export function ProjectLinks({ post, compact = false }: { post: ProjectSummary; 
 	return (
 		<>
 			{live ? (
-				<a className={compact ? 'text-link' : 'button button-ghost'} href={live} target="_blank" rel="noopener noreferrer">
+				<a className={compact ? 'text-link' : 'button button-ghost'} href={live} target="_blank" rel={externalRel(live)}>
 					{t.live} <ArrowUpRightIcon />
 					<span className="visually-hidden">{t.liveOf(name)}</span>
 				</a>
