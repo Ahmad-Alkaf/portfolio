@@ -12,7 +12,7 @@ case:
   result: متاح على cornertill.com كنسخة تجريبية مجانية، بكل الميزات وبدون بطاقة ائتمان. المحل يدير المخزون والبيع والفواتير ولوحة المبيعات من أي جهاز فيه متصفح، بالإنجليزية أو العربية.
 ---
 
-> CornerTill متاح على [cornertill.com](https://cornertill.com) كنسخة تجريبية مجانية. الكود المصدري في مستودع عام على [GitHub](https://github.com/Ahmad-Alkaf/CornerTill) (الكود متاح للقراءة source-available، برخصة PolyForm Noncommercial؛ وكان مفتوح المصدر حتى نوفمبر 2026). [![نجوم GitHub](https://img.shields.io/github/stars/Ahmad-Alkaf/CornerTill?style=social&label=Stars)](https://github.com/Ahmad-Alkaf/CornerTill)
+> CornerTill متاح على [cornertill.com](https://cornertill.com) كنسخة تجريبية مجانية. الكود المصدري في مستودع عام على [GitHub](https://github.com/Ahmad-Alkaf/CornerTill) (مفتوح المصدر، برخصة AGPL-3.0). [![نجوم GitHub](https://img.shields.io/github/stars/Ahmad-Alkaf/CornerTill?style=social&label=Stars)](https://github.com/Ahmad-Alkaf/CornerTill)
 
 > Laptop POS صار اسمه **CornerTill**. تغيّر اسم المشروع في نوفمبر 2026، وانتقل المستودع إلى [Ahmad-Alkaf/CornerTill](https://github.com/Ahmad-Alkaf/CornerTill) على GitHub. الروابط القديمة للمستودع ما زالت تعمل.
 {: .prompt-info}
@@ -59,7 +59,7 @@ _لوحة المبيعات — تحليلات المبيعات في نظرة و�
 
 ## الخلاصة
 
-تطبيق ويب لنقاط البيع السحابية لمحلات التجزئة، متاح كنسخة تجريبية مجانية على [cornertill.com](https://cornertill.com). الكود متاح للقراءة (source-available) في [مستودع](https://github.com/Ahmad-Alkaf/CornerTill) عام.
+تطبيق ويب لنقاط البيع السحابية لمحلات التجزئة، متاح كنسخة تجريبية مجانية على [cornertill.com](https://cornertill.com). الكود مفتوح المصدر في [مستودع](https://github.com/Ahmad-Alkaf/CornerTill) عام، برخصة AGPL-3.0.
 
 - مبني بـ **Laravel** و **Inertia** و **React + TypeScript**، والتنسيق بـ **Tailwind CSS**، على **MySQL**.
 - المخزون، والبيع، والفواتير، ومتابعة الكميات، ولوحات المبيعات، مع حسابات للمحل بأدوار متعددة.
