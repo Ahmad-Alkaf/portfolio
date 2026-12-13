@@ -15,9 +15,29 @@ export const site = {
 		{ type: 'linkedin', label: 'LinkedIn', handle: 'in/Ahmad-Alkaf', url: 'https://www.linkedin.com/in/Ahmad-Alkaf' },
 		{ type: 'x', label: 'X', handle: '@Ahmad_Alkaf_', url: 'https://x.com/Ahmad_Alkaf_' }
 	],
-	// KafLabs is the brand of Ahmed's own web products.
-	brand: { name: 'KafLabs', url: 'https://kaflabs.com' }
+	// KafLabs is the brand of Ahmed's own web products. `hosts` are the KafLabs site and the product sites.
+	brand: {
+		name: 'KafLabs',
+		url: 'https://kaflabs.com',
+		hosts: ['kaflabs.com', 'cornertill.com', 'pdf-anvil.com', 'qr-anvil.com', 'setup-forge.com']
+	}
 } as const;
+
+/**
+ * The `rel` of an external link that opens in a new tab. A link to a KafLabs site sends the
+ * referrer, so that site can see the visits that come from this site. The Referrer-Policy of
+ * public/_headers (strict-origin-when-cross-origin) sends only the origin, not the page path.
+ * Each other external link sends no referrer.
+ */
+export function externalRel(href: string): string {
+	let host = '';
+	try {
+		host = new URL(href).hostname.replace(/^www\./, '');
+	} catch {
+		// Not an absolute URL.
+	}
+	return (site.brand.hosts as readonly string[]).includes(host) ? 'noopener' : 'noopener noreferrer';
+}
 
 /**
  * A skill in the grouped skills list. `tag` links it to /tags/<tag>/ when a project uses it.

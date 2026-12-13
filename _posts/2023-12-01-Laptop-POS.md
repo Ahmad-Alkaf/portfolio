@@ -27,7 +27,7 @@ case:
   result: Live at cornertill.com as a free beta, with all features and no credit card. A store runs its inventory, checkout, bills, and dashboard from any device with a browser, in English or Arabic.
 ---
 
-> CornerTill is live at [cornertill.com](https://cornertill.com) as a free beta. The source code is in a public repo on [GitHub](https://github.com/Ahmad-Alkaf/CornerTill) (source-available, PolyForm Noncommercial license; it was open source until November 2026). [![GitHub stars](https://img.shields.io/github/stars/Ahmad-Alkaf/CornerTill?style=social&label=Stars)](https://github.com/Ahmad-Alkaf/CornerTill)
+> CornerTill is live at [cornertill.com](https://cornertill.com) as a free beta. The source code is in a public repo on [GitHub](https://github.com/Ahmad-Alkaf/CornerTill) (open source, AGPL-3.0 license). [![GitHub stars](https://img.shields.io/github/stars/Ahmad-Alkaf/CornerTill?style=social&label=Stars)](https://github.com/Ahmad-Alkaf/CornerTill)
 
 > Laptop POS is now **CornerTill**. The project was renamed in November 2026, and the repository moved to [Ahmad-Alkaf/CornerTill](https://github.com/Ahmad-Alkaf/CornerTill) on GitHub. Old links to the repository still work.
 {: .prompt-info}
@@ -74,7 +74,7 @@ _Dashboard page — sales analytics at a glance_
 
 ## Summary
 
-A cloud POS web application for retail stores, live as a free beta at [cornertill.com](https://cornertill.com). Source-available in a public [repository](https://github.com/Ahmad-Alkaf/CornerTill).
+A cloud POS web application for retail stores, live as a free beta at [cornertill.com](https://cornertill.com). Open source in a public [repository](https://github.com/Ahmad-Alkaf/CornerTill), under the AGPL-3.0 license.
 
 - Built with **Laravel**, **Inertia**, and **React + TypeScript**, styled with **Tailwind CSS**, on **MySQL**.
 - Inventory, checkout, bills, stock tracking, and sales dashboards, with multi-role store accounts.

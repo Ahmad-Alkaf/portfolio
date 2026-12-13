@@ -10,7 +10,7 @@ import { getDict, localePath, localText, type Lang } from '@/i18n';
 import { getProjects, getResume, truncate } from '@/lib/content';
 import { renderMarkdown } from '@/lib/markdown';
 import { pageMetadata, personJsonLd } from '@/lib/seo';
-import { site } from '@/site.config';
+import { externalRel, site } from '@/site.config';
 
 // The Resume page. The text comes from _tabs/resume.md (English) and
 // _tabs/resume.ar.md (Arabic). The markers <!-- skills --> and <!-- projects -->
@@ -57,7 +57,7 @@ function ResumeProjects({ lang }: { lang: Lang }) {
 						{post.links.live ? (
 							<>
 								{' · '}
-								<a href={post.links.live} target="_blank" rel="noopener noreferrer" dir="ltr">
+								<a href={post.links.live} target="_blank" rel={externalRel(post.links.live)} dir="ltr">
 									{host(post.links.live)}
 								</a>
 							</>
